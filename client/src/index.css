@@ -1,0 +1,117 @@
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+}
+
+@layer base {
+  :root {
+    /* Stunning Light Amethyst & Indigo Theme */
+    --background: 260 30% 95%; /* Soft lavender background */
+    --foreground: 250 43% 10%; /* Deep violet text */
+
+    --card: 0 0% 100%; /* Pure white cards */
+    --card-foreground: 250 43% 10%;
+
+    --popover: 0 0% 100%; /* Pure white popovers */
+    --popover-foreground: 250 43% 10%;
+
+    --primary: 262 83% 58%; /* Vibrant Amethyst */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 250 20% 90%; /* Light purple input backs */
+    --secondary-foreground: 250 43% 10%;
+
+    --muted: 250 20% 90%;
+    --muted-foreground: 250 15% 40%;
+
+    --accent: 280 80% 60%; /* Magenta/Pink */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 340 82% 52%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 250 20% 80%; /* Sharp purple borders */
+    --input: 250 20% 80%;
+    --ring: 262 83% 58%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Stunning Deep Amethyst & Indigo Theme */
+    --background: 250 43% 8%;
+    --foreground: 250 20% 98%;
+
+    --card: 250 43% 12%;
+    --card-foreground: 250 20% 98%;
+
+    --popover: 250 43% 12%;
+    --popover-foreground: 250 20% 98%;
+
+    --primary: 262 83% 65%;
+    --primary-foreground: 250 20% 98%;
+
+    --secondary: 250 30% 20%;
+    --secondary-foreground: 250 20% 98%;
+
+    --muted: 250 30% 20%;
+    --muted-foreground: 250 15% 70%;
+
+    --accent: 280 80% 65%;
+    --accent-foreground: 250 20% 98%;
+
+    --destructive: 340 82% 52%;
+    --destructive-foreground: 250 20% 98%;
+
+    --border: 250 30% 22%;
+    --input: 250 30% 22%;
+    --ring: 262 83% 65%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+  
+  /* Glassmorphism utility */
+  .glass {
+    @apply bg-white/40 dark:bg-black/40 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-xl;
+  }
+}
+
+/* Custom Mesh Gradient Background */
+.mesh-bg {
+  background-color: hsl(var(--background));
+  background-image: 
+    radial-gradient(at 20% 10%, hsl(var(--primary) / 0.25) 0px, transparent 60%),
+    radial-gradient(at 80% 20%, hsl(var(--accent) / 0.25) 0px, transparent 60%),
+    radial-gradient(at 10% 80%, hsl(190 90% 60% / 0.25) 0px, transparent 60%),
+    radial-gradient(at 80% 80%, hsl(30 90% 65% / 0.25) 0px, transparent 60%),
+    radial-gradient(at 50% 50%, hsl(var(--secondary) / 0.20) 0px, transparent 60%);
+  background-attachment: fixed;
+}

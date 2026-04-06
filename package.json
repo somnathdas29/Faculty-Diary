@@ -1,0 +1,16 @@
+{
+  "name": "faculty-diary",
+  "version": "1.0.0",
+  "description": "Faculty Diary Full-Stack Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm run start --prefix server",
+    "client": "npm run dev --prefix client",
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "mongodb": "^7.1.1"
+  }
+}

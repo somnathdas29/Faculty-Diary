@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#7c3aed" rx="100"/>
+  <path fill="#ffffff" d="M150 350 V150 H300 V200 H200 V240 H280 V290 H200 V350 Z"/>
+  <path fill="#ffffff" d="M350 150 H450 Q500 150 500 250 Q500 350 450 350 H350 Z M400 200 V300 H450 Q465 300 465 250 Q465 200 450 200 Z"/>
+</svg>
